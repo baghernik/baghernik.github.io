@@ -888,7 +888,8 @@
                 <a href="#memberships">Memberships</a>
                 <a href="#gallery">Field Work</a>
                 <a href="#contact">Contact</a>
-            </div>
+                            <a href="#peer-review">Peer Review</a>
+                </div>
         </div>
     </nav>
 
@@ -978,6 +979,20 @@
                 </div>
 
             </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">2020 – Present</div>
+                    <div class="timeline-content">
+                        <h3>AI-Driven Engineering & Smart Infrastructure Management</h3>
+                        <h4>Digital Transformation in Civil & Water Engineering</h4>
+                        <p><strong>AI-Driven Smart Management of Operating Dams:</strong> Leveraging artificial intelligence capabilities to design and develop intelligent web-based management and monitoring platforms for operational dams and reservoirs.</p>
+                        <p style="margin-top: 0.8rem;"><strong>AI-Assisted Data Engineering & Workflow Automation:</strong> Utilizing AI workflows, custom agents/skills, and scripting to accelerate complex Excel data processing, hydrological modeling data pipelines, and analytical reporting.</p>
+                        <p style="margin-top: 0.8rem;"><strong>AI in Civil & Infrastructure Project Management:</strong> Implementing AI tools and predictive analytics for scheduling, resource allocation, risk mitigation, and lifecycle management of civil engineering projects.</p>
+                        <p style="margin-top: 0.8rem;"><strong>AI-Powered Architectural Design, Drafting & 3D Visualization:</strong> Employing generative AI for architectural layout generation, automated 2D plan drafting, high-fidelity 3D rendering, and immersive visual representations.</p>
+                        <p style="margin-top: 0.8rem;"><strong>AI-Integrated Structural Engineering & Automated Computational Design:</strong> Applying AI algorithms and automated code generation for civil structural analysis, design optimization, safety code compliance, and structural health monitoring.</p>
+                    </div>
+                </div>
+
         </div>
     </section>
 
@@ -1134,6 +1149,15 @@
             </ul>
         </div>
     </section>
+        <!-- Peer Review Section (Full Width) - Light Green -->
+        <div id="peer-review" class="card memberships-card" style="background-color: #dcfce7; margin-top: 1.5rem;">
+            <h3>Peer Review & Editorial Service</h3>
+            <ul>
+                <li><span class="membership-date">2026:</span> Reviewer, Journal of AQUA — Water Infrastructure, Ecosystems and Society (IWA Publishing)</li>
+                <li><span class="membership-date">2026:</span> Reviewer, Journal of the Royal Society of New Zealand (Taylor & Francis)</li>
+            </ul>
+        </div>
+
 
     <!-- Gallery Section - Pinkish Green Background with Moving Stars -->
     <section id="gallery">
@@ -1283,7 +1307,7 @@
         });
 
         // --- 3. Scroll Spy (Active Menu Item) ---
-        const sections = document.querySelectorAll('section, #memberships');
+        const sections = document.querySelectorAll('section, #memberships, #peer-review');
         const navLinks = document.querySelectorAll('.nav-links a');
 
         window.addEventListener('scroll', () => {
